@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,80 @@
     <meta name="description" content="Mon Jardin Interactif - Plante, arrose et regarde ton jardin évoluer !">
     <title>Mon Jardin Interactif</title>
 </head>
+<body>
+    <main>
+        <h1>Planter des fleurs</h1>
 
+        <div class="container">
+            <section class="partie-gauche">
+                <form id="formulaire">
+                    <div class="form-jardin">
+                        <label for="plante1">Emplacement 1 :</label>
+                        <select id="plante1" name="plante1">
+                            <option value="">--Sélectionnez une plante--</option>
+                            <option value="rose">Fleur rose</option>
+                            <option value="blanche">Fleur blanche</option>
+                            <option value="bleu">Fleur bleue</option>
+                            <option value="orange">Fleur orange</option>
+                        </select>
+                    </div>
+
+                    <div class="form-jardin">
+                        <label for="plante2">Emplacement 2 :</label>
+                        <select id="plante2" name="plante2">
+                            <option value="">--Sélectionnez une plante--</option>
+                            <option value="rose">Fleur rose</option>
+                            <option value="blanche">Fleur blanche</option>
+                            <option value="bleu">Fleur bleue</option>
+                            <option value="orange">Fleur orange</option>
+                        </select>
+                    </div>
+
+                    <div class="form-jardin">
+                        <label for="plante3">Emplacement 3 :</label>
+                        <select id="plante3" name="plante3">
+                            <option value="">--Sélectionnez une plante--</option>
+                            <option value="rose">Fleur rose</option>
+                            <option value="blanche">Fleur blanche</option>
+                            <option value="bleu">Fleur bleue</option>
+                            <option value="orange">Fleur orange</option>
+                        </select>
+                    </div>
+
+                    <div class="form-jardin">
+                        <label for="plante4">Emplacement 4 :</label>
+                        <select id="plante4" name="plante4">
+                            <option value="">--Sélectionnez une plante--</option>
+                            <option value="rose">Fleur rose</option>
+                            <option value="blanche">Fleur blanche</option>
+                            <option value="bleu">Fleur bleue</option>
+                            <option value="orange">Fleur orange</option>
+                        </select>
+                    </div>
+
+                    <button type="button" id="btn-planter">Planter</button>
+                </form>
+
+                <div class="zone-arrosoir">
+                    <img src="" alt="Arrosoir" id="image-arrosoir">
+                    <button type="button" id="btn-arrosoir">Arroser</button>
+                </div>
+            </section>
+
+            <section class="panel-droite">
+                <h2>Mon jardin</h2>
+
+                <div class="jardin">
+                    <img src="img/jardin.png" alt="Image du jardin" class="image-jardin">
+
+                    <div class="emplacement emplacement1" id="emplacement1"></div>
+                    <div class="emplacement emplacement2" id="emplacement2"></div>
+                    <div class="emplacement emplacement3" id="emplacement3"></div>
+                    <div class="emplacement emplacement4" id="emplacement4"></div>
+                </div>
+            </section>
+        </div>
+    </main>
 
     <script src="script.js"></script>
 </body>
